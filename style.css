@@ -25,3 +25,16 @@ nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 40px; padding-top: 
 .langs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--muted); margin: -12px 0 24px; }
 .langs strong { color: var(--text); }
 h3 { font-size: 17px; margin: 22px 0 4px; }
+#how { margin: 36px 0 8px; }
+.how { list-style: none; counter-reset: step; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.how li { counter-increment: step; }
+.how figure { margin: 0; }
+.how img, .how .split { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); background: #fff; }
+.how .split { position: relative; overflow: hidden; }
+.how .split img { border: 0; border-radius: 0; }
+.how .split .more { position: absolute; inset: 0; clip-path: inset(0 0 0 50%); }
+.how .split::after { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: var(--accent); }
+.how figcaption { font-size: 15px; line-height: 1.45; margin-top: 10px; color: var(--muted); }
+.how figcaption strong { display: block; color: var(--text); font-size: 16px; }
+.how figcaption strong::before { content: counter(step) ". "; color: var(--accent); }
+@media (max-width: 700px) { .how { grid-template-columns: repeat(2, 1fr); } }
