@@ -22,3 +22,6 @@ p, li { color: var(--text); }
 a { color: var(--accent); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 20px 0; }
 nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; }
+.langs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--muted); margin: -12px 0 24px; }
+.langs strong { color: var(--text); }
+h3 { font-size: 17px; margin: 22px 0 4px; }
